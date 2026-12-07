@@ -1,0 +1,351 @@
+
+.column1 {
+  float: center;
+  justify-content: center;
+}
+
+.column2 {
+  float: center;
+}
+
+.column3 {
+  float: fixed;
+}
+
+.three-columns-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr 350px;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+hr.dot {
+  border-top: 2px dotted black;
+}
+
+span { 
+  display: inline-block; 
+} 
+
+.reflective-paragraph {
+  line-height: 1.6;
+}
+
+a, a:visited {
+  color: black; 
+}
+
+.reflective-paragraph,
+.sentence-noflip {
+  transform: scaleX(-1);
+  text-align: right;
+}
+
+a.sentence-noflip {
+  display: block;
+  text-align: right;
+}
+
+.sentence {
+  font-family: serif;
+  font-size: 18pt;
+  color: black;
+  display: inline;
+  white-space: normal;
+  line-height: 1.2;
+}
+
+.sentence {
+  font-family: serif;
+  font-size: 12pt;
+  color: black;
+  display: inline;
+  white-space: normal;
+  line-height: 1.2;
+}
+
+.sentence .word,
+.sentence .letter {
+  display: inline;
+}
+
+.sentence.revealed {
+  direction: rtl;
+  unicode-bidi: isolate;
+  background-color: rgb(239, 239, 239);
+}
+
+.sentence.revealed .word {
+  display: inline-block;
+  transform: scaleX(-1);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.reflective-paragraph .bibliography {
+  transform: none;
+}
+
+.reflective-paragraph .bibliography:hover {
+  transform: scaleX(-1);
+}
+
+.sentence-noflip {
+  font-family: serif;
+  font-size: 18pt;
+  color: black;
+  display: inline-block;
+  white-space: pre-wrap; 
+  vertical-align: baseline;
+  text-align: left;
+  line-height: 1.2;
+
+}
+
+.sentence2 {
+  font-family: serif;
+  font-size: 12pt;
+  color: black;
+  display: inline-block;
+  white-space: pre-wrap; 
+  vertical-align: baseline;
+  transform: scaleX(-1);
+  text-align: right;
+  line-height: 1.2;
+
+}
+
+.sentence2:hover {
+  transform: scaleX(1);
+    text-align: left;
+    background-color: rgb(239, 239, 239)
+}
+
+.sentence2-noflip {
+  font-family: serif;
+  font-size: 12pt;
+  color: black;
+  display: inline-block;
+  white-space: pre-wrap; 
+  vertical-align: baseline;
+  text-align: left;
+  line-height: 1.2;
+padding-right: 1ch;
+}
+
+.sentence3 {
+  font-family: serif;
+  font-size: 18pt;
+  color: black;
+  white-space: pre-wrap; 
+  transform: scaleX(-1);
+  text-align: center;
+  line-height: 1.2;
+
+}
+
+.sentence3:hover {
+  transform: scaleX(1);
+    text-align: center;
+}
+
+.sentence3-noflip {
+  font-family: serif;
+  font-size: 18pt;
+  color: black;
+  white-space: pre-wrap; 
+  text-align: center;
+  line-height: 1.2;
+
+}
+
+.columnimage {
+  width: 50%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.columnimage2 {
+  width: 5%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.imagetext {
+  width: 50%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  padding-top: 5px;
+  position: sticky;
+
+}
+
+.imagetext3 {
+  display: inline-block;
+  font-family: serif;
+  font-size: 16pt;
+  position:fixed;
+  text-align: right;
+  padding-left:250px;
+  color:rgb(151, 151, 151);
+}
+
+.imagetext3:hover {
+  transform: scaleX(1);
+  text-decoration: underline;
+  text-align: right;
+  color:grey;
+}
+
+.imagetext3:link {
+  text-decoration: none;
+  color: grey;
+
+}
+.imagetext3:link:visited {
+  font-size: 22pt;
+  font-family: serif;
+  text-decoration: none;
+  color: grey;
+  
+}
+
+.imagetext2 {
+  width: 50%;
+  height: auto;
+  display: flex;
+  margin: 0 auto;
+  position: sticky ;
+  text-decoration: none;
+  text-align: center;
+}
+.imagetext2:link:hover {
+  text-decoration: underline;
+
+}
+
+.sentence4 {
+  font-family: Antiqua,serif;
+  font-size: 60pt;
+  display: inline-block;
+  color: black;
+  white-space: pre-wrap; 
+  transform: scaleX(-1);
+  text-align: center;
+  line-height: 1.2;
+  position: sticky;
+  top: 0;              
+  text-align: center;  
+  width: 100%;         
+  z-index: 100; 
+
+}
+.sentence4:hover {
+  transform: scaleX(1);
+    text-align: center;
+}
+.sentence4-nosticknoflip {
+  font-family: serif;
+  font-size: 18pt;
+  display: inline-block;
+  color: black;
+  white-space: pre-wrap; 
+  text-align: center;
+  line-height: 1.2;
+  top: 0;              
+  text-align: center;  
+  width: 100%;         
+  background: #fff;    
+  z-index: 100; 
+
+}
+.sentence5 {
+  font-family: serif;
+  font-size: 18pt;
+  display: inline-block;
+  color: black;
+  white-space: pre-wrap; 
+  transform: scaleX(-1);
+  text-align: center;
+  line-height: 1.2;
+  position: sticky;
+  top: 0;              
+  text-align: center;  
+  width: 100%;         
+  background: #fff;    
+  z-index: 100; 
+
+}
+
+.table {
+  padding-left: 150px;
+  position:sticky;
+  position:-webkit-sticky
+}
+
+.td {
+  padding-left: 150px;
+  position:sticky;
+  position:-webkit-sticky
+}
+
+
+.bibliography {
+  font-family: serif;
+  font-size: 12pt;
+  color: black;
+  display: inline-block;
+  white-space: pre-wrap; 
+  vertical-align: baseline;
+  text-align: center;
+  line-height: 1.2;
+  transform: scaleX(-1);
+}
+
+.bibliography:link {
+  color: blue;
+}
+
+.bibliography.bibliography:hover {
+  transform: scaleX(1);
+  background-color: rgb(239, 239, 239);
+}
+
+.sentence4sub{
+  font-family: serif;
+  font-size: 18pt;
+  display: inline-block;
+  color: black;
+  white-space: pre-wrap; 
+  transform: scaleX(-1);
+  text-align: center;
+  line-height: 1.2;
+  top: 0;              
+  text-align: center;  
+  width: 100%;         
+  z-index: 100;
+}
+
+.sentence4sub:hover {
+  transform: scaleX(1);
+    text-align: center;
+}
+
+.footertext{
+  font-family: serif;
+  font-size: 12pt;
+  color: white;
+  white-space: pre-wrap; 
+  transform: scaleX(-1);
+}
+footer {
+  margin: 0 auto;
+  max-width: 2200px;
+  background-color: black;
+  padding: 0 20px; 
+}
